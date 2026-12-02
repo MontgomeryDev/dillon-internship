@@ -2,7 +2,6 @@ import React, { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import Skeleton from "../UI/Skeleton";
 import axios from "axios";
-import AOS from "aos";
 
 const TopSellers = () => {
   const [loading, setLoading] = useState(true);
